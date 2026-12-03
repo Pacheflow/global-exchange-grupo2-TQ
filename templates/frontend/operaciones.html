@@ -51,7 +51,7 @@
       </section>
     {% elif es_cajero and not es_presencial %}
       <section class="ge-card ge-card--pad24"><strong>{% if es_historial_cajero %}Historial de operaciones{% else %}Bandeja operativa{% endif %}</strong><p>{% if es_historial_cajero %}Operaciones finalizadas de los clientes de la casa de cambio. Consulta de solo lectura.{% else %}Operaciones pendientes de los clientes de la casa de cambio. Consultá el detalle para liquidar una operación elegible.{% endif %}</p></section>
-      {% if not es_historial_cajero %}<a class="ge-btn-primary" href="{% url 'operaciones_web:presencial' %}">Nueva operación en efectivo</a>{% endif %}
+      {% if not es_historial_cajero %}<a class="ge-btn-primary" href="{% url 'operaciones_web:presencial' %}">Nueva operación</a>{% endif %}
     {% elif cliente_operacion or es_presencial %}
       <section class="ge-client-context ge-card" aria-label="Cliente seleccionado">
         {% if es_presencial %}
