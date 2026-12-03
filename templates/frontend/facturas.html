@@ -29,7 +29,7 @@
               {% csrf_token %}
               <button class="ge-btn-outline" type="submit">Actualizar estado</button>
             </form>
-            <a class="ge-btn-primary" href="{% url 'facturacion:descargar' factura.pk 'pdf' %}">Descargar PDF</a>
+            <a class="ge-btn-primary" style="color: #fff; font-weight: 700" href="{% url 'facturacion:descargar' factura.pk 'pdf' %}">Descargar PDF</a>
           {% endif %}
         </td></tr>
       {% empty %}<tr><td colspan="5">Todavía no hay facturas para consultar.</td></tr>{% endfor %}</tbody>
